@@ -3697,6 +3697,207 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Switch:SW_Nidec_CAS-120A1"
+			(pin_names
+				(offset 1)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SW"
+				(at 0 4.318 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SW_Nidec_CAS-120A1"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Button_Switch_SMD:Nidec_Copal_CAS-120A"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.nidec-components.com/e/catalog/switch/cas.pdf"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Switch, single pole double throw"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "switch single-pole double-throw spdt ON-ON"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*Nidec?Copal?CAS?120A*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SW_Nidec_CAS-120A1_0_1"
+				(circle
+					(center -2.032 0)
+					(radius 0.4572)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.651 0.254) (xy 1.651 2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 2.54)
+					(radius 0.4572)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 -2.54)
+					(radius 0.4572)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SW_Nidec_CAS-120A1_1_1"
+				(rectangle
+					(start -3.175 3.81)
+					(end 3.175 -3.81)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 2.54 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Transistor_FET:AO3401A"
 			(pin_names
 				(hide yes)
@@ -4545,8 +4746,8 @@
 		(uuid "1ad3b7dc-1a98-48b7-b360-677fbdaf888e")
 	)
 	(rectangle
-		(start 12.7 176.53)
-		(end 52.07 196.85)
+		(start 52.07 176.53)
+		(end 91.44 196.85)
 		(stroke
 			(width 0.254)
 			(type solid)
@@ -4556,9 +4757,21 @@
 		)
 		(uuid "ba434891-19a9-42a6-9f78-5f3c7fafcec2")
 	)
+	(rectangle
+		(start 13.335 170.18)
+		(end 50.8 196.85)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "cab53560-dfdf-48bc-bed5-5fcb94550be4")
+	)
 	(text "RESONATOR"
 		(exclude_from_sim no)
-		(at 23.368 174.752 0)
+		(at 62.738 174.752 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -4579,6 +4792,18 @@
 			)
 		)
 		(uuid "9bd65dd8-8dc9-4874-beb9-7828ccc2dea5")
+	)
+	(text "BOOT0"
+		(exclude_from_sim no)
+		(at 19.558 168.148 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(thickness 0.508)
+				(bold yes)
+			)
+		)
+		(uuid "be6be172-f117-4c3f-bca2-7ea9163206f4")
 	)
 	(text "USB: POWER AND DATA (overengineered)"
 		(exclude_from_sim no)
@@ -4822,6 +5047,16 @@
 	)
 	(wire
 		(pts
+			(xy 36.83 184.15) (xy 49.53 184.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ced4108-4cc5-4d32-b5cf-9e6630eec94c")
+	)
+	(wire
+		(pts
 			(xy 69.85 77.47) (xy 69.85 82.55)
 		)
 		(stroke
@@ -4872,7 +5107,7 @@
 	)
 	(wire
 		(pts
-			(xy 15.24 181.61) (xy 29.21 181.61)
+			(xy 54.61 181.61) (xy 68.58 181.61)
 		)
 		(stroke
 			(width 0)
@@ -4912,7 +5147,7 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 186.69) (xy 33.02 190.5)
+			(xy 72.39 186.69) (xy 72.39 190.5)
 		)
 		(stroke
 			(width 0)
@@ -5012,7 +5247,7 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 116.84) (xy 148.59 116.84)
+			(xy 213.36 97.79) (xy 227.33 97.79)
 		)
 		(stroke
 			(width 0)
@@ -5072,6 +5307,16 @@
 	)
 	(wire
 		(pts
+			(xy 16.51 186.69) (xy 16.51 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ce16e16-121f-4a1f-a29a-d713408b44e7")
+	)
+	(wire
+		(pts
 			(xy 52.07 41.91) (xy 59.69 41.91)
 		)
 		(stroke
@@ -5092,7 +5337,7 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 181.61) (xy 50.8 181.61)
+			(xy 76.2 181.61) (xy 90.17 181.61)
 		)
 		(stroke
 			(width 0)
@@ -5132,7 +5377,7 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 111.76) (xy 148.59 111.76)
+			(xy 213.36 92.71) (xy 227.33 92.71)
 		)
 		(stroke
 			(width 0)
@@ -5242,6 +5487,16 @@
 	)
 	(wire
 		(pts
+			(xy 16.51 176.53) (xy 16.51 181.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be31389e-f990-43cd-ae6b-20af6c54a370")
+	)
+	(wire
+		(pts
 			(xy 45.72 62.23) (xy 50.8 62.23)
 		)
 		(stroke
@@ -5332,6 +5587,16 @@
 	)
 	(wire
 		(pts
+			(xy 19.05 186.69) (xy 16.51 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc3919bb-44bc-413c-9185-b61eaf457519")
+	)
+	(wire
+		(pts
 			(xy 193.04 43.18) (xy 193.04 48.26)
 		)
 		(stroke
@@ -5349,6 +5614,16 @@
 			(type default)
 		)
 		(uuid "e663e79a-0f24-4b45-ad3c-6f361cbb6e86")
+	)
+	(wire
+		(pts
+			(xy 16.51 181.61) (xy 19.05 181.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e70d0811-f0bc-422d-b6a5-c2a39192525f")
 	)
 	(wire
 		(pts
@@ -5372,7 +5647,7 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 114.3) (xy 148.59 114.3)
+			(xy 213.36 95.25) (xy 227.33 95.25)
 		)
 		(stroke
 			(width 0)
@@ -5421,7 +5696,7 @@
 		(uuid "fddb06b5-1c59-423d-8591-f102b2f2fbe6")
 	)
 	(label "STM_OSC_IN"
-		(at 15.24 181.61 0)
+		(at 54.61 181.61 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5431,7 +5706,7 @@
 		(uuid "53430091-09fb-4e7a-b6ab-ce2bafaea67d")
 	)
 	(label "STM_OSC_IN"
-		(at 134.62 114.3 0)
+		(at 213.36 95.25 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5441,7 +5716,7 @@
 		(uuid "6926c356-1581-4156-9e1c-23f301770523")
 	)
 	(label "STM_OSC_OUT"
-		(at 134.62 116.84 0)
+		(at 213.36 97.79 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5451,7 +5726,7 @@
 		(uuid "9cea3ae7-fa4b-4461-b826-d6d515d25cdf")
 	)
 	(label "STM_OSC_OUT"
-		(at 50.8 181.61 180)
+		(at 90.17 181.61 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5461,7 +5736,7 @@
 		(uuid "acd6b73a-e971-4ff7-9c93-f4a4449b5811")
 	)
 	(label "STM_BOOT0"
-		(at 134.62 111.76 0)
+		(at 213.36 92.71 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5480,6 +5755,16 @@
 		)
 		(uuid "d9e4c418-6369-4762-a0b8-6f60fb5bd2df")
 	)
+	(label "STM_BOOT0"
+		(at 49.53 184.15 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ea8c41c5-12f3-43b0-a2db-0a02f916c622")
+	)
 	(label "USB_D-"
 		(at 93.98 57.15 0)
 		(effects
@@ -5492,7 +5777,7 @@
 	)
 	(symbol
 		(lib_id "Device:Resonator")
-		(at 33.02 181.61 0)
+		(at 72.39 181.61 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5502,7 +5787,7 @@
 		(dnp no)
 		(uuid "02b3706b-9aa7-4eef-b2ab-f791d4df5d76")
 		(property "Reference" "Y1"
-			(at 28.194 177.546 0)
+			(at 67.564 177.546 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5513,7 +5798,7 @@
 			)
 		)
 		(property "Value" "Resonator"
-			(at 34.798 177.8 0)
+			(at 74.168 177.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5524,7 +5809,7 @@
 			)
 		)
 		(property "Footprint" "Crystal:Resonator_SMD_Murata_CSTxExxV-3Pin_3.0x1.1mm_HandSoldering"
-			(at 32.385 181.61 0)
+			(at 71.755 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5535,7 +5820,7 @@
 			)
 		)
 		(property "Datasheet" "https://pim.murata.com/asset/pim4/ceramicResonatorCrystalUnit/SPEC_CSTNE8M00G520000R0_PDF_CERAMICRESONATORCRYSTALUNIT?lastModifiedDatetime=20250707192031"
-			(at 32.385 181.61 0)
+			(at 71.755 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5546,7 +5831,7 @@
 			)
 		)
 		(property "Description" "Three pin ceramic resonator"
-			(at 33.02 181.61 0)
+			(at 72.39 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5557,7 +5842,7 @@
 			)
 		)
 		(property "TME" "CSTNE8M00G520000R0"
-			(at 33.02 181.61 90)
+			(at 72.39 181.61 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5568,7 +5853,7 @@
 			)
 		)
 		(property "MAN" "CSTNE8M00G520000R0"
-			(at 33.02 181.61 90)
+			(at 72.39 181.61 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5579,7 +5864,7 @@
 			)
 		)
 		(property "URL" "https://www.tme.eu/pl/details/cstne8m00g520000r0/rezonatory-i-generatory/murata/"
-			(at 33.02 181.61 90)
+			(at 72.39 181.61 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6718,6 +7003,88 @@
 		)
 	)
 	(symbol
+		(lib_id "Switch:SW_Nidec_CAS-120A1")
+		(at 24.13 184.15 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5390b000-c24c-4771-a61b-be48d743a562")
+		(property "Reference" "SW1"
+			(at 31.242 193.802 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "2 state switch"
+			(at 31.75 190.246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_SMD:Nidec_Copal_CAS-120A"
+			(at 24.13 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.nidec-components.com/e/catalog/switch/cas.pdf"
+			(at 24.13 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Switch, single pole double throw"
+			(at 24.13 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "e9d60fce-2130-4f92-99f1-d3c50c123087")
+		)
+		(pin "1"
+			(uuid "cc1fa578-d5c3-438d-b012-6176a1bb416c")
+		)
+		(pin "2"
+			(uuid "72bdf9b1-6abd-4734-abf1-383a6d32d9d4")
+		)
+		(instances
+			(project "beating-hearth"
+				(path "/69382b11-0bad-40b4-aa17-1a02430e759d"
+					(reference "SW1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:LED")
 		(at 198.12 34.29 90)
 		(unit 1)
@@ -7004,6 +7371,86 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 33.02 184.15 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6fbbaa1c-f8ae-447e-ac1c-451d7af85aa6")
+		(property "Reference" "R6"
+			(at 33.02 177.8 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 33.02 180.34 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 33.02 185.928 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 33.02 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 33.02 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "382b5803-3dfd-4063-972c-f007da27addd")
+		)
+		(pin "2"
+			(uuid "44ac7108-1d49-484e-9240-5100898bf6e4")
+		)
+		(instances
+			(project "beating-hearth"
+				(path "/69382b11-0bad-40b4-aa17-1a02430e759d"
+					(reference "R6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 110.49 82.55 0)
 		(unit 1)
@@ -7160,7 +7607,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 33.02 190.5 0)
+		(at 72.39 190.5 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7171,7 +7618,7 @@
 		(fields_autoplaced yes)
 		(uuid "86097fc3-25ab-409d-99aa-61ec7c608e9c")
 		(property "Reference" "#PWR011"
-			(at 33.02 196.85 0)
+			(at 72.39 196.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7182,7 +7629,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 33.02 195.58 0)
+			(at 72.39 195.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7192,7 +7639,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 33.02 190.5 0)
+			(at 72.39 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7203,7 +7650,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 33.02 190.5 0)
+			(at 72.39 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7214,7 +7661,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 33.02 190.5 0)
+			(at 72.39 190.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8303,6 +8750,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 16.51 190.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cc1b60f0-1883-4f15-8274-a3c717d1e402")
+		(property "Reference" "#PWR013"
+			(at 16.51 196.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 16.51 195.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 16.51 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 16.51 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 16.51 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "92dd3fc6-6678-43b0-b79d-ebc0df994f4d")
+		)
+		(instances
+			(project "beating-hearth"
+				(path "/69382b11-0bad-40b4-aa17-1a02430e759d"
+					(reference "#PWR013")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector_Generic:Conn_01x01")
 		(at 87.63 74.93 270)
 		(unit 1)
@@ -8666,7 +9191,7 @@
 	)
 	(symbol
 		(lib_id "STM32F042F6P6:STM32F042F6P6")
-		(at 148.59 111.76 0)
+		(at 227.33 92.71 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8677,7 +9202,7 @@
 		(fields_autoplaced yes)
 		(uuid "df6be345-0bbb-4e0e-8951-3fdda725f2a4")
 		(property "Reference" "IC1"
-			(at 171.45 104.14 0)
+			(at 250.19 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8687,7 +9212,7 @@
 			)
 		)
 		(property "Value" "STM32F042F6P6"
-			(at 171.45 106.68 0)
+			(at 250.19 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8697,7 +9222,7 @@
 			)
 		)
 		(property "Footprint" "SOP65P640X120-20N"
-			(at 190.5 206.68 0)
+			(at 269.24 187.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8709,7 +9234,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.st.com/resource/en/datasheet/stm32f042c4.pdf"
-			(at 190.5 306.68 0)
+			(at 269.24 287.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8721,7 +9246,7 @@
 			)
 		)
 		(property "Description" "32-Bit MCU 32K Flash USB2.0 CAN TSSOP20 STMicroelectronics STM32F042F6P6, 32bit ARM Cortex M0 Microcontroller, 48MHz, 32 kB Flash, 20-Pin TSSOP"
-			(at 148.59 111.76 0)
+			(at 227.33 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8732,7 +9257,7 @@
 			)
 		)
 		(property "Height" "1.2"
-			(at 190.5 506.68 0)
+			(at 269.24 487.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8744,7 +9269,7 @@
 			)
 		)
 		(property "TME Electronic Components Part Number" ""
-			(at 190.5 606.68 0)
+			(at 269.24 587.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8756,7 +9281,7 @@
 			)
 		)
 		(property "TME Electronic Components Price/Stock" ""
-			(at 190.5 706.68 0)
+			(at 269.24 687.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8768,7 +9293,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "STMicroelectronics"
-			(at 190.5 806.68 0)
+			(at 269.24 787.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8780,7 +9305,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "STM32F042F6P6"
-			(at 190.5 906.68 0)
+			(at 269.24 887.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8933,6 +9458,84 @@
 			(project "beating-hearth"
 				(path "/69382b11-0bad-40b4-aa17-1a02430e759d"
 					(reference "#PWR05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 16.51 176.53 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "eb1a3c72-230a-4f6a-a69e-1da8907c64f7")
+		(property "Reference" "#PWR014"
+			(at 16.51 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 16.51 171.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 16.51 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 16.51 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 16.51 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "65aa4392-8ed8-4475-a733-c8e296d30f14")
+		)
+		(instances
+			(project "beating-hearth"
+				(path "/69382b11-0bad-40b4-aa17-1a02430e759d"
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
