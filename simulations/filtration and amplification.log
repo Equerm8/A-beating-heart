@@ -1,6 +1,6 @@
 LTspice 26.1.1 for Windows
 Circuit: C:\Users\Equer\Desktop\projekty\A beating heart\simulations\filtration and amplification.net
-Start Time: Wed Nov 25 17:33:51 2026
+Start Time: Tue Dec  1 21:41:35 2026
 Options:plotwinsize=0
 solver = Normal
 Maximum thread count: 12
@@ -10,8 +10,8 @@ method = trap
 Compress1stOrder = true
 Compress2ndOrder = true
 Direct Newton iteration succeeded in finding operating point.
-Total elapsed time: 0.312 seconds.
-Total iterations: 17216
+Total elapsed time: 0.540 seconds.
+Total iterations: 17700
 
 Files loaded:
 C:\Users\Equer\Desktop\projekty\A beating heart\simulations\filtration and amplification.net
