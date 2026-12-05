@@ -12861,7 +12861,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x01")
-		(at 135.89 100.33 270)
+		(at 119.38 100.33 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -12872,7 +12872,7 @@
 		(dnp no)
 		(uuid "101aea6b-3d32-4048-8f94-a161347ee09e")
 		(property "Reference" "J6"
-			(at 138.43 100.076 90)
+			(at 121.92 100.076 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12883,7 +12883,7 @@
 			)
 		)
 		(property "Value" "TP_PPG_STAGE1_OUT"
-			(at 115.57 103.378 90)
+			(at 99.06 103.378 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12894,7 +12894,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
-			(at 135.89 100.33 0)
+			(at 119.38 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12905,7 +12905,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 135.89 100.33 0)
+			(at 119.38 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12916,7 +12916,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 135.89 100.33 0)
+			(at 119.38 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18728,7 +18728,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x01")
-		(at 182.88 100.33 270)
+		(at 72.39 100.33 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -18739,7 +18739,7 @@
 		(dnp no)
 		(uuid "8bbaf797-6a4b-4b75-9628-dc38ef61adc2")
 		(property "Reference" "J5"
-			(at 185.42 100.076 90)
+			(at 74.93 100.076 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18750,7 +18750,7 @@
 			)
 		)
 		(property "Value" "TP_PPG_source"
-			(at 165.862 100.33 90)
+			(at 78.74 104.14 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18761,7 +18761,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
-			(at 182.88 100.33 0)
+			(at 72.39 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18772,7 +18772,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 182.88 100.33 0)
+			(at 72.39 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18783,7 +18783,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 182.88 100.33 0)
+			(at 72.39 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24072,7 +24072,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x01")
-		(at 88.9 139.7 270)
+		(at 166.37 139.7 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -24083,7 +24083,7 @@
 		(dnp no)
 		(uuid "f0d78165-18c1-4772-bf7e-16683d65b548")
 		(property "Reference" "J9"
-			(at 91.44 139.446 90)
+			(at 168.91 139.446 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24094,7 +24094,7 @@
 			)
 		)
 		(property "Value" "TP_PPG_STAGE3_OUT"
-			(at 67.31 139.954 90)
+			(at 144.78 139.954 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24105,7 +24105,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
-			(at 88.9 139.7 0)
+			(at 166.37 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24116,7 +24116,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 88.9 139.7 0)
+			(at 166.37 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24127,7 +24127,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 88.9 139.7 0)
+			(at 166.37 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24502,7 +24502,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x01")
-		(at 172.72 139.7 270)
+		(at 82.55 139.7 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -24513,7 +24513,7 @@
 		(dnp no)
 		(uuid "f64db46f-5e37-43a7-9099-1bf2bfec6573")
 		(property "Reference" "J8"
-			(at 175.26 139.446 90)
+			(at 85.09 139.446 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24524,7 +24524,7 @@
 			)
 		)
 		(property "Value" "TP_PPG_STAGE2_OUT"
-			(at 152.4 142.748 90)
+			(at 84.836 143.256 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24535,7 +24535,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
-			(at 172.72 139.7 0)
+			(at 82.55 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24546,7 +24546,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 172.72 139.7 0)
+			(at 82.55 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24557,7 +24557,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 172.72 139.7 0)
+			(at 82.55 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
