@@ -19513,6 +19513,17 @@
 				)
 			)
 		)
+		(property "URL" "https://www.tme.eu/pl/details/bc817-40-dio/tranzystory-npn-smd/diotec-semiconductor/bc817-40/"
+			(at 346.71 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c9d89328-d754-4c8d-aca6-a8daaa005e07")
 		)
