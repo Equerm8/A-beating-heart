@@ -22760,7 +22760,7 @@
 				)
 			)
 		)
-		(property "Value" "STM32F042F6P6"
+		(property "Value" "STM32F070F6P6"
 			(at 309.88 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
